@@ -1,52 +1,33 @@
-# Hi there! Aristiklever is here! 👋
-<!-- <h2 style="text-align: center;" >Hi there! Aristiklever is here! 👋</h2>
-<hr/> -->
+# Aristiklever R. Sousa
 
-I'm a self-taught passionate  Full Stack Developer / Backend Software Engineer from Brazil 🇧🇷
+Full stack engineer, backend-leaning, from Ceará, Brazil. I work close to the people who
+use the software: understand the problem on site, ship a small first version, and keep
+improving it in production.
 
-- 💼 Full-Stack Developer at [PluralMed](https://www.pluralmed.com.br/)
+Most of my recent work lives in private repositories, so here is what it looks like.
 
-- ❤️ I love writing code in all the time
+### Selected work
 
-- 💬 Ask me about anything [here](https://github.com/anuraghazra/Aristiklever-R-Sousa/issues)
+**Emergency-care workflow for a public health platform** · Laravel, Vue, PostgreSQL
+Main developer. Took it from prototype to live in production, with a gradual rollout
+alongside the legacy flow and a configurable triage protocol.
 
-## Skills/Technologies
-Laravel (3+ years), Nodejs (2 years+), Javascript, Typescript, Tailwind CSS, Figma, Slack, JIRA, Trello, API REST, API RESTful, SOLID, TDD, DDD, PostgreSQL, MySQL, MariaDB, AWS S3, Github Actions, CI/CD
+**[GS FIT](https://gsfit.aridev.com.br)** · Laravel, React, TypeScript, PostgreSQL, Capacitor
+My own product, connecting personal trainers and their clients. Workouts are saved on the
+device first and synced later, so a bad gym signal doesn't lose a session.
 
-<table style="width: 100%">
-  <tr style="width: 100%;">
-    <td style="border: none;">
-      <strong>Languages</strong>
-      <div>
-        <code><img height="40" alt="php" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"></code>
-        <code><img height="40" alt="javascript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
-        <code><img height="40" alt="typescript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"></code>
-      </div>
-    </td>
-    <td style="border: none;">
-      <strong>Frameworks</strong>
-      <div>
-        <code><img height="40" alt="laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" /></code>
-        <code><img height="40" alt="vuejs" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" /></code>
-        <code><img height="40" alt="react" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"></code>
-      </div>
-    </td>
-  </tr>
-</table>
+### Stack
 
-## About me
+PHP and Laravel · TypeScript, React and Vue · Node.js and NestJS · PostgreSQL · Docker ·
+GitHub Actions
 
-Versatile Full Stack Engineer, specialized in Back-End, with 3+ years of experience, I drove high-impact projects contributing mainly in the health area, as Plural Med and Hospital do Coração, demonstrating proficiency in PHP, Laravel, Node.js and Docker, always focusing on the user experience, through technologies such as Vue and React;
+### Public code
 
-Contributed mainly in the health area, efficiently implemented SOLID principles, resolved outsourced system flaws, and enhanced legacy code, emphasizing strategic planning and impactful solutions;
+- [05-nest-clean](https://github.com/Aristiklever-R-Sousa/05-nest-clean): forum API with NestJS, Clean Architecture and DDD (course project)
+- [gympass-app-api](https://github.com/Aristiklever-R-Sousa/gympass-app-api): Node.js API with unit and e2e tests (course project)
+- [uva_disciplina_ia](https://github.com/Aristiklever-R-Sousa/uva_disciplina_ia): search, genetic algorithms and Q-learning (university)
 
-Innovated telemedicine modules, integrated external APIs, and streamlined deployments, showcasing adaptability and leadership, impacting 10k+ people, totaling over US$20,000 per month;
+### Contact
 
-## Get In Touch
-- Email: [aristirodsousa@gmail.com](mailto:aristirodsousa@gmail.com)
-- Linkedin: [in/aristiklever-r-sousa](https://linkedin.com/in/aristiklever-r-sousa?locale=en_US)
-<!-- - Instagram: kleversousa.dev -->
-
-### Stats
-| <a href="https://github.com/Aristiklever-R-Sousa/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Aristiklever-R-Sousa&show_icons=true&include_all_commits=true&theme=algolia" alt="Aristiklever's github stats" /></a> | <a href="https://github.com/Aristiklever-R-Sousa/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aristiklever-R-Sousa&layout=compact&theme=algolia&hide_border=true" /></a> |
-| ------------- | ------------- |
+Open to remote roles and to travel.
+[LinkedIn](https://www.linkedin.com/in/aristiklever-r-sousa/) · [aristirodsousa@gmail.com](mailto:aristirodsousa@gmail.com)
