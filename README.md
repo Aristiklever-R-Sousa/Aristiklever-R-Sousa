@@ -15,6 +15,8 @@ alongside the legacy flow and a configurable triage protocol.
 **[GS FIT](https://gsfit.aridev.com.br)** · Laravel, React, TypeScript, PostgreSQL, Capacitor
 My own product, connecting personal trainers and their clients. Workouts are saved on the
 device first and synced later, so a bad gym signal doesn't lose a session.
+Built and run solo: about 4,100 automated tests across API and web, CI on pull requests,
+and an Android app under review on Google Play.
 
 ### Stack
 
